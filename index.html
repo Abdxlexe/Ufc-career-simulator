@@ -1407,7 +1407,7 @@ nav{
   .modal-close{ top:6px !important; right:6px !important; width:44px; height:44px; font-size:1.3rem !important; }
   .modal-title{ padding-right:34px; font-size:1.15rem !important; line-height:1.25; }
   @keyframes sheetUp{ from{ transform:translateY(36px); opacity:0; } to{ transform:none; opacity:1; } }
-  .card-results-overlay{ overflow:hidden; }
+  .card-results-overlay{ overflow-y:auto !important; overflow-x:hidden; -webkit-overflow-scrolling:touch; overscroll-behavior:contain; touch-action:pan-y; align-items:flex-start; padding:0 !important; }
   .card-results-box{ width:100% !important; max-width:100% !important; min-width:0 !important; margin:0 !important; padding:16px 12px calc(24px + var(--m-safe-b)) !important; border-radius:0 !important; }
   .card-bout-row{ flex-direction:column; align-items:stretch !important; gap:8px; padding:12px !important; }
   .card-bout-method{ text-align:left !important; width:100%; }
